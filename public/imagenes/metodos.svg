@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#eaf1fb"/>
+<rect x="30" y="50" width="140" height="140" fill="#c9d2de"/>
+<circle cx="100" cy="120" r="12" fill="#6f7c8d"/>
+<rect x="230" y="50" width="140" height="140" fill="#c9d2de"/>
+<rect x="250" y="115" width="100" height="10" fill="#6f7c8d"/>
+<rect x="430" y="50" width="140" height="140" fill="#c9d2de"/>
+<rect x="450" y="70" width="100" height="100" fill="#6f7c8d"/>
+<text x="60" y="225" fill="#13315c" style="font:bold 18px Verdana">Punto</text>
+<text x="265" y="225" fill="#13315c" style="font:bold 18px Verdana">Línea</text>
+<text x="455" y="225" fill="#13315c" style="font:bold 18px Verdana">Extendida</text>
+<text x="40" y="290" fill="#13315c" style="font:16px Verdana">El punto central es el más fácil y seguro para empezar</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#eaf1fb"/>
+<rect x="90" y="80" width="70" height="190" fill="#1f5aa6"/>
+<rect x="110" y="50" width="30" height="30" fill="#0b2545"/>
+<rect x="90" y="150" width="70" height="60" fill="#f5a623"/>
+<circle cx="185" cy="60" r="12" fill="#9fc3f0"/>
+<circle cx="215" cy="50" r="16" fill="#9fc3f0"/>
+<circle cx="250" cy="60" r="12" fill="#9fc3f0"/>
+<circle cx="410" cy="170" r="110" fill="#1b2430"/>
+<circle cx="410" cy="170" r="92" fill="#eaf1fb"/>
+<ellipse cx="410" cy="120" rx="24" ry="45" fill="#1f5aa6"/>
+<ellipse cx="410" cy="120" rx="24" ry="45" fill="#1f5aa6" transform="rotate(90 410 170)"/>
+<ellipse cx="410" cy="120" rx="24" ry="45" fill="#1f5aa6" transform="rotate(180 410 170)"/>
+<ellipse cx="410" cy="120" rx="24" ry="45" fill="#1f5aa6" transform="rotate(270 410 170)"/>
+<circle cx="410" cy="170" r="18" fill="#f5a623"/>
+<text x="90" y="320" fill="#13315c" style="font:bold 22px Verdana">Limpieza con aire comprimido</text>
+</svg>

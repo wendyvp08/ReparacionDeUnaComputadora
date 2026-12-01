@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#eaf1fb"/>
+<rect x="30" y="60" width="200" height="140" fill="#8a97a8"/>
+<rect x="50" y="80" width="160" height="100" fill="#aab6c5"/>
+<text x="70" y="140" fill="#13315c" style="font:bold 22px Verdana">SSD</text>
+<rect x="200" y="200" width="30" height="30" fill="#e0b23c"/>
+<text x="30" y="260" fill="#13315c" style="font:bold 17px Verdana">SATA de 2.5 pulgadas</text>
+<rect x="290" y="105" width="270" height="55" fill="#1b7f4b"/>
+<rect x="305" y="115" width="50" height="35" fill="#1b2430"/>
+<rect x="370" y="115" width="50" height="35" fill="#1b2430"/>
+<rect x="540" y="105" width="20" height="55" fill="#e0b23c"/>
+<text x="290" y="200" fill="#13315c" style="font:bold 17px Verdana">M.2 NVMe</text>
+<text x="30" y="315" fill="#13315c" style="font:16px Verdana">No son intercambiables: revisa qué conexión tiene tu equipo</text>
+</svg>

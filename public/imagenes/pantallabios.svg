@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#eaf1fb"/>
+<rect x="60" y="15" width="480" height="270" fill="#0b2545"/>
+<rect x="75" y="30" width="450" height="240" fill="#1f3fa0"/>
+<rect x="75" y="30" width="450" height="28" fill="#9fc3f0"/>
+<rect x="255" y="30" width="70" height="28" fill="#f5a623"/>
+<text x="90" y="50" fill="#0b2545" style="font:bold 14px Verdana">Main   Advanced</text>
+<text x="265" y="50" fill="#0b2545" style="font:bold 14px Verdana">Boot</text>
+<text x="340" y="50" fill="#0b2545" style="font:bold 14px Verdana">Security   Exit</text>
+<rect x="95" y="85" width="300" height="26" fill="#f5a623"/>
+<text x="105" y="104" fill="#0b2545" style="font:bold 15px Verdana">1. USB Flash Drive</text>
+<text x="105" y="140" fill="#ffffff" style="font:15px Verdana">2. Windows Boot Manager</text>
+<text x="105" y="170" fill="#ffffff" style="font:15px Verdana">3. Disco duro SATA</text>
+<text x="95" y="250" fill="#cfe2fa" style="font:14px Verdana">F10 guardar y salir     Esc cancelar</text>
+<text x="60" y="320" fill="#13315c" style="font:bold 18px Verdana">Menú de arranque (Boot) de la BIOS</text>
+</svg>

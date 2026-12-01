@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#eaf1fb"/>
+<rect x="80" y="60" width="440" height="100" fill="#1b7f4b"/>
+<rect x="100" y="80" width="60" height="50" fill="#1b2430"/>
+<rect x="180" y="80" width="60" height="50" fill="#1b2430"/>
+<rect x="340" y="80" width="60" height="50" fill="#1b2430"/>
+<rect x="420" y="80" width="60" height="50" fill="#1b2430"/>
+<rect x="80" y="160" width="440" height="14" fill="#e0b23c"/>
+<rect x="276" y="160" width="12" height="14" fill="#eaf1fb"/>
+<rect x="60" y="205" width="480" height="40" fill="#1b2430"/>
+<rect x="38" y="190" width="26" height="70" fill="#f5a623"/>
+<rect x="536" y="190" width="26" height="70" fill="#f5a623"/>
+<text x="80" y="40" fill="#13315c" style="font:bold 17px Verdana">La muesca debe coincidir con la guía de la ranura</text>
+<text x="60" y="290" fill="#13315c" style="font:bold 17px Verdana">Pestañas naranjas: se abren y se cierran con clic</text>
+<text x="60" y="320" fill="#13315c" style="font:16px Verdana">Presiona parejo desde los dos extremos</text>
+</svg>

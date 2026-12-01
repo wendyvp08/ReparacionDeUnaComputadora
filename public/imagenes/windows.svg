@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#eaf1fb"/>
+<rect x="200" y="30" width="95" height="95" fill="#1f8fe0"/>
+<rect x="305" y="30" width="95" height="95" fill="#1f8fe0"/>
+<rect x="200" y="135" width="95" height="95" fill="#1f8fe0"/>
+<rect x="305" y="135" width="95" height="95" fill="#1f8fe0"/>
+<text x="195" y="300" fill="#13315c" style="font:bold 32px Verdana">Windows</text>
+</svg>

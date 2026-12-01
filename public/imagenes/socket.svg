@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#eaf1fb"/>
+<rect x="150" y="20" width="270" height="270" fill="#1b7f4b"/>
+<rect x="180" y="50" width="210" height="210" fill="#c9d2de"/>
+<rect x="200" y="70" width="170" height="170" fill="#8a97a8"/>
+<polygon points="180,50 228,50 180,98" fill="#e0b23c"/>
+<rect x="400" y="60" width="14" height="160" fill="#5b6778"/>
+<rect x="400" y="60" width="80" height="14" fill="#5b6778"/>
+<text x="425" y="250" fill="#13315c" style="font:bold 16px Verdana">Palanca</text>
+<text x="20" y="45" fill="#13315c" style="font:bold 16px Verdana">Triángulo dorado</text>
+<text x="20" y="325" fill="#13315c" style="font:bold 18px Verdana">El triángulo del CPU debe coincidir con el del socket</text>
+</svg>

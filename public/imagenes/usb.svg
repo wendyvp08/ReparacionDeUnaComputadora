@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<rect width="600" height="340" fill="#eaf1fb"/>
+<rect x="110" y="105" width="270" height="100" rx="12" fill="#1f5aa6"/>
+<rect x="380" y="130" width="100" height="50" fill="#c9d2de"/>
+<rect x="400" y="145" width="14" height="20" fill="#1b2430"/>
+<rect x="440" y="145" width="14" height="20" fill="#1b2430"/>
+<circle cx="145" cy="155" r="12" fill="#eaf1fb"/>
+<text x="185" y="166" fill="#ffffff" style="font:bold 28px Verdana">ISO</text>
+<text x="110" y="290" fill="#13315c" style="font:bold 22px Verdana">Memoria USB de 8 GB o más</text>
+</svg>
