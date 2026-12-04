@@ -73,3 +73,16 @@ Route::get('/consultas/{id}/editar', [$c, 'editar'])->name('consultas.editar');
 Route::put('/consultas/{id}', [$c, 'actualizar'])->name('consultas.actualizar');
 Route::delete('/consultas/{id}', [$c, 'eliminar'])->name('consultas.eliminar');
 Route::get('/gracias', [$c, 'pagina'])->defaults('vista', 'consultas.gracias')->name('gracias');
+
+
+
+Route::get('/revisar-datos-privado', function () {
+    abort_unless(request('clave') === 'Revisar2026', 404);
+
+    return response()->json([
+        'categorias' => \App\Models\Categoria::count(),
+        'guias' => \App\Models\Guia::count(),
+        'sistemas' => \App\Models\Sistema::count(),
+        'herramientas' => \App\Models\Herramienta::count(),
+    ]);
+});
