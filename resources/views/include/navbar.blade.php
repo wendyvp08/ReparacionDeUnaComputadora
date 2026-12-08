@@ -5,5 +5,4 @@
     <a href="{{ route('mantenimiento') }}">Mantenimiento</a>
     <a href="{{ route('sistemas.index') }}">Sistemas</a>
     <a href="{{ route('consultas.crear') }}">Consulta</a>
-    <a href="{{ route('mapa') }}">Mapa</a>
 </nav>
