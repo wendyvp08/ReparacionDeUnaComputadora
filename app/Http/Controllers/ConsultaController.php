@@ -1,3 +1,4 @@
+
 <?php
 
 namespace App\Http\Controllers;
@@ -26,25 +27,37 @@ class ConsultaController extends Controller
 
     public function index()
     {
-        return view('consultas.index', ['consultas' => Consulta::with('categoria')->orderByDesc('id')->get()]);
+        return view('consultas.index', [
+            'consultas' => Consulta::with('categoria')
+                ->orderByDesc('id')
+                ->get()
+        ]);
     }
 
     public function crear()
     {
-        return view('consultas.crear', ['categorias' => Categoria::orderBy('nombre')->get()]);
+        return view('consultas.crear', [
+            'categorias' => Categoria::orderBy('nombre')->get()
+        ]);
     }
 
     public function guardar(Request $request)
     {
         $datos = $request->validate($this->reglas, $this->mensajes);
+
         $datos['fecha'] = now()->toDateString();
+
         Consulta::create($datos);
-        return redirect()->route('gracias')->with('mensaje', 'Tu consulta fue guardada.');
+
+        return redirect()->route('gracias')
+            ->with('mensaje', 'Tu consulta fue guardada.');
     }
 
     public function ver($id)
     {
-        return view('consultas.ver', ['consulta' => Consulta::with('categoria')->findOrFail($id)]);
+        return view('consultas.ver', [
+            'consulta' => Consulta::with('categoria')->findOrFail($id)
+        ]);
     }
 
     public function editar($id)
@@ -59,17 +72,24 @@ class ConsultaController extends Controller
     {
         $reglas = $this->reglas;
         $reglas['estado'] = 'required|in:Pendiente,Atendida';
+
         $datos = $request->validate($reglas, $this->mensajes);
+
         Consulta::findOrFail($id)->update($datos);
-        return redirect()->route('consultas.index')->with('mensaje', 'Consulta actualizada.');
+
+        return redirect()->route('admin.consultas.index')
+            ->with('mensaje', 'Consulta actualizada.');
     }
 
     public function eliminar($id)
     {
         Consulta::findOrFail($id)->delete();
-        return redirect()->route('consultas.index')->with('mensaje', 'Consulta eliminada.');
+
+        return redirect()->route('admin.consultas.index')
+            ->with('mensaje', 'Consulta eliminada.');
     }
-        public function pagina($vista)
+
+    public function pagina($vista)
     {
         return view($vista);
     }

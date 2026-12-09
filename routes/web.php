@@ -64,25 +64,19 @@ Route::get('/bateria', [$g, 'pagina'])->defaults('vista', 'reparaciones.bateria'
 Route::get('/pantalla', [$g, 'pagina'])->defaults('vista', 'reparaciones.pantalla')->name('pantalla');
 Route::get('/teclado', [$g, 'pagina'])->defaults('vista', 'reparaciones.teclado')->name('teclado');
 
-// ConsultaController: formulario con CRUD (8 rutas)
-Route::get('/consultas', [$c, 'index'])->name('consultas.index');
+// ConsultaController: formulario público (3 rutas)
 Route::get('/consultas/nueva', [$c, 'crear'])->name('consultas.crear');
 Route::post('/consultas', [$c, 'guardar'])->name('consultas.guardar');
-Route::get('/consultas/{id}', [$c, 'ver'])->name('consultas.ver');
-Route::get('/consultas/{id}/editar', [$c, 'editar'])->name('consultas.editar');
-Route::put('/consultas/{id}', [$c, 'actualizar'])->name('consultas.actualizar');
-Route::delete('/consultas/{id}', [$c, 'eliminar'])->name('consultas.eliminar');
 Route::get('/gracias', [$c, 'pagina'])->defaults('vista', 'consultas.gracias')->name('gracias');
 
+// AdminAuthController: acceso de administrador (3 rutas)
+Route::get('/admin/login', [\App\Http\Controllers\AdminAuthController::class, 'login'])->name('admin.login');
+Route::post('/admin/login', [\App\Http\Controllers\AdminAuthController::class, 'autenticar'])->name('admin.autenticar');
+Route::post('/admin/logout', [\App\Http\Controllers\AdminAuthController::class, 'logout'])->middleware('admin')->name('admin.logout');
 
-
-Route::get('/revisar-datos-privado', function () {
-    abort_unless(request('clave') === 'Revisar2026', 404);
-
-    return response()->json([
-        'categorias' => \App\Models\Categoria::count(),
-        'guias' => \App\Models\Guia::count(),
-        'sistemas' => \App\Models\Sistema::count(),
-        'herramientas' => \App\Models\Herramienta::count(),
-    ]);
-});
+// ConsultaController: administración privada (5 rutas)
+Route::get('/admin/consultas', [$c, 'index'])->middleware('admin')->name('admin.consultas.index');
+Route::get('/admin/consultas/{id}', [$c, 'ver'])->middleware('admin')->name('admin.consultas.ver');
+Route::get('/admin/consultas/{id}/editar', [$c, 'editar'])->middleware('admin')->name('admin.consultas.editar');
+Route::put('/admin/consultas/{id}', [$c, 'actualizar'])->middleware('admin')->name('admin.consultas.actualizar');
+Route::delete('/admin/consultas/{id}', [$c, 'eliminar'])->middleware('admin')->name('admin.consultas.eliminar');
