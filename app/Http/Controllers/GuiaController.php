@@ -1,7 +1,6 @@
 <?php
 
 namespace App\Http\Controllers;
-
 use App\Models\Categoria;
 use App\Models\Guia;
 use App\Models\Herramienta;
