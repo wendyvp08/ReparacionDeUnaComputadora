@@ -27,8 +27,9 @@
             <li><a href="{{ route('windows') }}">Windows</a></li>
             <li><a href="{{ route('linux') }}">Linux</a></li>
 
-            <li class="group">Consultas</li>
-            <li><a href="{{ route('consultas.crear') }}">Enviar consulta</a></li>
+           <li class="group">Consultas</li>
+           <li><a href="{{ route('consultas.crear') }}">Enviar consulta</a></li>
+           <li><a href="{{ route('admin.login') }}">Ver consultas</a></li>
         </ul>
     </aside>
 

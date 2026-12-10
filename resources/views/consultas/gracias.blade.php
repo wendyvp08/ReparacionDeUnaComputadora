@@ -1,11 +1,13 @@
-@extends('layouts.master')
+@extends('layouts.app')
 
-@section('content')
-    <h1>¡Gracias por tu consulta!</h1>
+@section('titulo', 'Gracias por tu consulta')
 
-    <p>Recibimos tu mensaje y te responderemos pronto.</p>
+@section('contenido')
+    <div class="hero">
+        <h1>¡Gracias por tu consulta!</h1>
 
-    <p>
-        <a href="{{ route('inicio') }}">Ir al inicio</a>
-    </p>
+        <p>Recibimos tu mensaje y te responderemos pronto.</p>
+
+        <a class="boton" href="{{ route('inicio') }}">Ir al inicio</a>
+    </div>
 @endsection
